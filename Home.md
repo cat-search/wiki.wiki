@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+[_TOC_]
